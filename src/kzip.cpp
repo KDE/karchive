@@ -990,8 +990,7 @@ bool KZip::closeArchive()
         buffer[6] = entryNeedsZip64 ? 45 : 0x14;
         buffer[7] = 0;
 
-        // General purpose bit flag
-        // qToLittleEndian<quint16>(0, buffer + 8);
+        // General purpose bit flag: 0, from the memset above
 
         // compression method
         qToLittleEndian<quint16>(char(entry->encoding()), buffer + 10);
