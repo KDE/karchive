@@ -1833,6 +1833,17 @@ KFilterBase *K7Zip::K7ZipPrivate::getFilter(const Folder *folder,
                 return nullptr;
             }
 
+            // Strip the AES block padding
+            const quint32 outStreamIndex = folder->getCoderOutStreamIndex(currentCoderIndex);
+            if (outStreamIndex >= static_cast<quint32>(folder->unpackSizes.size())) {
+                qCDebug(KArchiveLog) << "AES output size missing";
+                return nullptr;
+            }
+            const quint64 decryptedSize = folder->unpackSizes.at(outStreamIndex);
+            if (static_cast<quint64>(decryptedData.size()) > decryptedSize) {
+                decryptedData.truncate(decryptedSize);
+            }
+
             if (currentCoderIndex + 1 < folder->folderInfos.size()) {
                 deflatedData = decryptedData; // set the data for the filter to the decrypted data
                 int nextCoderIndex = currentCoderIndex + 1;
@@ -2023,6 +2034,17 @@ QByteArray K7Zip::K7ZipPrivate::readAndDecodePackedStreams(bool readMainStreamIn
                 return QByteArray();
             }
 
+            // With AES, getFilter() returns the filter of the next coder
+            const int outputCoderIndex = (coder.methodID == k_AES) ? coderIndex + 1 : coderIndex;
+            const quint32 outputStreamIndex = folder->getCoderOutStreamIndex(outputCoderIndex);
+            if (outputStreamIndex >= static_cast<quint32>(folder->unpackSizes.size())) {
+                qCDebug(KArchiveLog) << "coder output size missing";
+                filter->terminate();
+                delete filter;
+                return QByteArray();
+            }
+            const quint64 outputSize = folder->unpackSizes.at(outputStreamIndex);
+
             filter->setInBuffer(deflatedData.data(), deflatedData.size());
 
             QByteArray outBuffer;
@@ -2031,8 +2053,14 @@ QByteArray K7Zip::K7ZipPrivate::readAndDecodePackedStreams(bool readMainStreamIn
 
             KFilterBase::Result result = KFilterBase::Ok;
             QByteArray inflatedDataTmp;
-            while (result != KFilterBase::End && result != KFilterBase::Error && !filter->inBufferEmpty()) {
-                filter->setOutBuffer(outBuffer.data(), outBuffer.size());
+            while (result != KFilterBase::End) {
+                const quint64 remaining = outputSize - inflatedDataTmp.size();
+                if (remaining == 0) {
+                    break;
+                }
+                const qsizetype outBufferSize = std::min(static_cast<quint64>(outBuffer.size()), remaining);
+                filter->setOutBuffer(outBuffer.data(), outBufferSize);
+                const int inBufferAvailable = filter->inBufferAvailable();
                 result = filter->uncompress();
                 if (result == KFilterBase::Error) {
                     qCDebug(KArchiveLog) << " decode error";
@@ -2040,22 +2068,30 @@ QByteArray K7Zip::K7ZipPrivate::readAndDecodePackedStreams(bool readMainStreamIn
                     delete filter;
                     return QByteArray();
                 }
-                const qsizetype uncompressedBytes = outBuffer.size() - filter->outBufferAvailable();
+                const qsizetype uncompressedBytes = outBufferSize - filter->outBufferAvailable();
 
                 // append the uncompressed data to inflate buffer
                 inflatedDataTmp.append(outBuffer.data(), uncompressedBytes);
 
-                if (result == KFilterBase::End) {
-                    // qCDebug(KArchiveLog) << "Finished unpacking";
-                    break; // Finished.
+                // Input used up or no progress
+                if ((filter->inBufferEmpty() && filter->outBufferAvailable() > 0)
+                    || (uncompressedBytes == 0 && filter->inBufferAvailable() == inBufferAvailable)) {
+                    break;
                 }
             }
 
-            if (result != KFilterBase::End && !filter->inBufferEmpty()) {
-                qCDebug(KArchiveLog) << "decode failed result" << result;
-                filter->terminate();
-                delete filter;
-                return QByteArray();
+            // LZMA streams in 7z have no end marker, the declared size ends them
+            const quint64 outputMethodID = folder->folderInfos.at(outputCoderIndex).methodID;
+            const bool streamHasEnd = outputMethodID != k_LZMA && outputMethodID != k_BCJ;
+            if (streamHasEnd && result != KFilterBase::End && static_cast<quint64>(inflatedDataTmp.size()) == outputSize) {
+                char extraByte;
+                filter->setOutBuffer(&extraByte, 1);
+                if (filter->uncompress() != KFilterBase::Error && filter->outBufferAvailable() == 0) {
+                    qCWarning(KArchiveLog) << "Coder output bigger than the size the archive declares. Open a bug if this is a genuine file." << outputSize;
+                    filter->terminate();
+                    delete filter;
+                    return QByteArray();
+                }
             }
 
             filter->terminate();
@@ -2071,11 +2107,13 @@ QByteArray K7Zip::K7ZipPrivate::readAndDecodePackedStreams(bool readMainStreamIn
 
         inflatedDatas.clear();
 
+        if (static_cast<size_t>(inflated.size()) != unpackSize) {
+            qCWarning(KArchiveLog) << "Folder size differs from the size the archive declares. Open a bug if this is a genuine file." << inflated.size()
+                                   << unpackSize;
+            return QByteArray();
+        }
+
         if (folder->unpackCRCDefined) {
-            if ((size_t)inflated.size() < unpackSize) {
-                qCDebug(KArchiveLog) << "wrong crc size data";
-                return QByteArray();
-            }
             quint32 crc = crc32(0, (Bytef *)(inflated.data()), unpackSize);
             if (crc != folder->unpackCRC) {
                 qCDebug(KArchiveLog) << "wrong crc";

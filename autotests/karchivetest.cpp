@@ -2434,6 +2434,25 @@ void KArchiveTest::test7ZipLargeUnpackSize()
     QVERIFY(k7zip.close());
 }
 
+void KArchiveTest::test7ZipUnpackSizeTooSmall()
+{
+    // The archive declares 64 KiB for its folder, the LZMA2 stream in it holds 16 MiB of zeros
+    const QString fileName = QFINDTESTDATA("data/7z_unpack_size_too_small.7z");
+    QVERIFY(!fileName.isEmpty());
+
+    K7Zip k7zip(fileName);
+    QVERIFY(k7zip.open(QIODevice::ReadOnly));
+
+    const KArchiveFile *file = k7zip.directory()->file(QStringLiteral("zeros.bin"));
+    QVERIFY(file);
+    QCOMPARE(file->size(), 64 * 1024);
+
+    // More data than declared
+    QVERIFY(file->data().isEmpty());
+
+    QVERIFY(k7zip.close());
+}
+
 namespace
 {
 // A buffer that counts what is read from it.
@@ -2735,6 +2754,23 @@ void KArchiveTest::test7ZipShortAesProperties()
     // announce, so decrypting the data fails cleanly instead of reading past
     // them.
     QVERIFY(file->data().isEmpty());
+
+    QVERIFY(k7zip.close());
+}
+
+void KArchiveTest::test7ZipAesCopy()
+{
+    // The 46 bytes of the file are padded to 48 for AES
+    const QString fileName = QFINDTESTDATA("data/7z_aes_copy.7z");
+    QVERIFY(!fileName.isEmpty());
+
+    K7Zip k7zip(fileName);
+    k7zip.setPassword(QStringLiteral("youshallnotpass"));
+    QVERIFY(k7zip.open(QIODevice::ReadOnly));
+
+    const KArchiveFile *file = k7zip.directory()->file(QStringLiteral("file.txt"));
+    QVERIFY(file);
+    QCOMPARE(file->data(), QByteArray("Hello from an encrypted file in a 7z archive!\n"));
 
     QVERIFY(k7zip.close());
 }

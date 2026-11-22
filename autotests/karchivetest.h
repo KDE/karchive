@@ -152,6 +152,7 @@ private Q_SLOTS:
     void test7ZipTooManyFiles();
     void test7ZipTooManySubstreams();
     void test7ZipLargeUnpackSize();
+    void test7ZipUnpackSizeTooSmall();
     void test7ZipListingDecodesNoFileData();
     void test7ZipPackSizePastEnd();
     void test7ZipNextHeaderPastEnd();
@@ -166,6 +167,7 @@ private Q_SLOTS:
 #if HAVE_OPENSSL_SUPPORT
     void test7ZipPasswordProtected();
     void test7ZipShortAesProperties();
+    void test7ZipAesCopy();
 #endif
     void test7ZipReadCoder_data();
     void test7ZipReadCoder();
