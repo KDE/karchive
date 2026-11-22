@@ -658,7 +658,7 @@ int K7Zip::K7ZipPrivate::readByte()
     if (!buffer || pos + 1 > end) {
         return -1;
     }
-    return buffer[pos++];
+    return static_cast<unsigned char>(buffer[pos++]);
 }
 
 quint32 K7Zip::K7ZipPrivate::readUInt32()

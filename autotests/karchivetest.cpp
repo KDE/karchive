@@ -2372,6 +2372,22 @@ void KArchiveTest::test7ZipReadNumber()
     QVERIFY(k7zip.close());
 }
 
+void KArchiveTest::test7ZipCoderProperty0xFF()
+{
+    // The LZMA properties hold the dictionary size 0x1FF00, so a 0xFF byte
+    const QString fileName = QFINDTESTDATA("data/7z_coder_property_0xff.7z");
+    QVERIFY(!fileName.isEmpty());
+
+    K7Zip k7zip(fileName);
+    QVERIFY(k7zip.open(QIODevice::ReadOnly));
+
+    const KArchiveFile *file = k7zip.directory()->file(QStringLiteral("hello.txt"));
+    QVERIFY(file);
+    QCOMPARE(file->data(), QByteArray("Hello, World!\n"));
+
+    QVERIFY(k7zip.close());
+}
+
 // This test was added to verify that K7ZipPrivate::readNumber() decodes values
 // which do not fit in 32 bits. The archive holds 2 GiB of zeros, so the unpack
 // size stored in its header is 0x80000000. Before the fix the byte carrying bit
