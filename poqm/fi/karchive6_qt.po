@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-08-26 13:30+0300\n"
+"PO-Revision-Date: 2026-11-06 13:46+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -302,12 +302,10 @@ msgid "Failed to write back temp file: %1"
 msgstr "Väliaikaistiedoston kirjoittaminen takaisin epäonnistui: %1"
 
 #: ktar.cpp:632 ktar.cpp:637
-#, fuzzy, qt-format
-#| msgctxt "KTar|"
-#| msgid "Couldn't write alignment: %1"
+#, qt-format
 msgctxt "KTar|"
 msgid "Couldn't write end of archive: %1"
-msgstr "Tasausta ei voitu kirjoittaa: %1"
+msgstr "Arkiston loppua ei voitu kirjoittaa: %1"
 
 #: ktar.cpp:684
 #, qt-format
