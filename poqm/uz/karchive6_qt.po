@@ -1,0 +1,539 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: karchive6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: k7zip.cpp:2679
+msgctxt "K7Zip|"
+msgid "Could not get underlying device"
+msgstr "Asosiy qurilmani olib bölmadi"
+
+#: k7zip.cpp:2687
+msgctxt "K7Zip|"
+msgid "Read header failed"
+msgstr "Sarlavhani öqiş amalga oşmadi"
+
+#: k7zip.cpp:2693
+msgctxt "K7Zip|"
+msgid "Check signature failed"
+msgstr "Imzoni tekşiriş amalga oşmadi"
+
+#: k7zip.cpp:2716
+msgctxt "K7Zip|"
+msgid "Bad CRC"
+msgstr "Notöğri CRC"
+
+#: k7zip.cpp:2725
+msgctxt "K7Zip|"
+msgid "Next header size is too big"
+msgstr "Keyingi sarlavha ölçami juda katta"
+
+#: k7zip.cpp:2730
+msgctxt "K7Zip|"
+msgid "Next header size is less than zero"
+msgstr "Keyingi sarlavha ölçami noldan kiçik"
+
+#: k7zip.cpp:2741
+#, qt-format
+msgctxt "K7Zip|"
+msgid "Failed read next header size; should read %1, read %2"
+msgstr ""
+"Keyingi sarlavha ölçamini öqib bölmadi; %1 öqilişi kerak edi, %2 öqildi"
+
+#: k7zip.cpp:2754
+msgctxt "K7Zip|"
+msgid "Bad next header CRC"
+msgstr "Keyingi sarlavha CRC si notöğri"
+
+#: k7zip.cpp:2762
+msgctxt "K7Zip|"
+msgid "Error in header"
+msgstr "Sarlavhada xatolik"
+
+#: k7zip.cpp:2780 k7zip.cpp:2813
+msgctxt "K7Zip|"
+msgid "Password needed for this archive"
+msgstr "Bu arxiv uçun parol kerak"
+
+#: k7zip.cpp:2786
+msgctxt "K7Zip|"
+msgid "Wrong header type"
+msgstr "Sarlavha turi notöğri"
+
+#: k7zip.cpp:2796 k7zip.cpp:2802
+msgctxt "K7Zip|"
+msgid "Not implemented"
+msgstr "Amalga oşirilmagan"
+
+#: k7zip.cpp:2808
+msgctxt "K7Zip|"
+msgid "Error while reading main streams information"
+msgstr "Asosiy oqimlar maʼlumotini öqişda xatolik"
+
+#: k7zip.cpp:2831
+msgctxt "K7Zip|"
+msgid "Error while reading header"
+msgstr "Sarlavhani öqişda xatolik"
+
+#: k7zip.cpp:2839 k7zip.cpp:2847
+#, qt-format
+msgctxt "K7Zip|"
+msgid "Archive has %1 files which is more than the supported amount (%2)"
+msgstr "Arxivda %1 ta fayl bor, bu qöllab-quvvatlanadigan miqdordan (%2) köp"
+
+#: k7zip.cpp:2905
+msgctxt "K7Zip|"
+msgid "Error reading modification time"
+msgstr "Özgariş vaqtini öqişda xatolik"
+
+#: k7zip.cpp:2951
+msgctxt "K7Zip|"
+msgid "Error reading MTime"
+msgstr "MTime ni öqişda xatolik"
+
+#: k7zip.cpp:2958
+msgctxt "K7Zip|"
+msgid "Invalid"
+msgstr "Yaroqsiz"
+
+#: k7zip.cpp:2982
+#, qt-format
+msgctxt "K7Zip|"
+msgid "Read size failed (checkRecordsSize: %1, d->pos - ppp: %2, size: %3)"
+msgstr ""
+"Ölçamni öqiş muvaffaqiyatsiz tugadi (checkRecordsSize: %1, d->pos - ppp: %2, "
+"ölçam: %3)"
+
+#: k7zip.cpp:3028
+msgctxt "K7Zip|"
+msgid "contents"
+msgstr "tarkib"
+
+#: k7zip.cpp:3226
+msgctxt "K7Zip|"
+msgid "Write error"
+msgstr "Yoziş xatoligi"
+
+#: k7zip.cpp:3256
+msgctxt "K7Zip|"
+msgid "Failed while encoding header"
+msgstr "Sarlavhani kodlaşda xatolik"
+
+#: k7zip.cpp:3300
+msgctxt "K7Zip|"
+msgid "No file currently selected"
+msgstr "Hozirda heç qanday fayl tanlanmagan"
+
+#: k7zip.cpp:3324 k7zip.cpp:3376 k7zip.cpp:3416
+msgctxt "K7Zip|"
+msgid "Application error: 7-Zip file must be open before being written into"
+msgstr "Ilova xatoligi: yozişdan oldin 7-Zip fayli oçiq bölişi kerak"
+
+#: k7zip.cpp:3330 k7zip.cpp:3422
+msgctxt "K7Zip|"
+msgid "Application error: attempted to write into non-writable 7-Zip file"
+msgstr "Ilova xatoligi: yozib bölmaydigan 7-Zip fayliga yozişga urinildi"
+
+#: kar.cpp:50 kar.cpp:57 kar.cpp:64 kar.cpp:71
+msgctxt "KAr|"
+msgid "Cannot write to AR file"
+msgstr "AR fayliga yozib bölmaydi"
+
+#: kar.cpp:84
+#, qt-format
+msgctxt "KAr|"
+msgid "Unsupported mode %1"
+msgstr "Qöllab-quvvatlanmaydigan rejim: %1"
+
+#: kar.cpp:95
+msgctxt "KAr|"
+msgid "Invalid main magic"
+msgstr "Asosiy sehrli son (magic) notöğri"
+
+#: kar.cpp:112
+msgctxt "KAr|"
+msgid "Invalid magic"
+msgstr "Sehrli son (magic) notöğri"
+
+#: kar.cpp:123
+msgctxt "KAr|"
+msgid "Invalid size"
+msgstr "Ölçam notöğri"
+
+#: kar.cpp:143
+msgctxt "KAr|"
+msgid "Invalid longfilename reference"
+msgstr "Uzoq fayl nomi havolasi notöğri"
+
+#: kar.cpp:147
+msgctxt "KAr|"
+msgid "Invalid longfilename position reference"
+msgstr "Uzoq fayl nomi pozitsiyasi havolasi notöğri"
+
+#: karchive.cpp:178
+msgctxt "KArchive|"
+msgid "No filename or device was specified"
+msgstr "Fayl nomi yoki qurilma körsatilmagan"
+
+#: karchive.cpp:183
+#, qt-format
+msgctxt "KArchive|"
+msgid "Could not open device in mode %1"
+msgstr "Qurilmani %1 rejimida oçib bölmadi"
+
+#: karchive.cpp:210
+#, qt-format
+msgctxt "KArchive|"
+msgid "QSaveFile creation for %1 failed: %2"
+msgstr "%1 uçun QSaveFile yaratiş amalga oşmadi: %2"
+
+#: karchive.cpp:229
+#, qt-format
+msgctxt "KArchive|"
+msgid "Unsupported mode %1"
+msgstr "Qöllab-quvvatlanmaydigan rejim: %1"
+
+#: karchive.cpp:238
+msgctxt "KArchive|"
+msgid "Archive already closed"
+msgstr "Arxiv allaqaçon yopilgan"
+
+#: karchive.cpp:286
+#, qt-format
+msgctxt "KArchive|"
+msgid "%1 doesn't exist or is not a regular file."
+msgstr "%1 mavjud emas yoki oddiy fayl emas."
+
+#: karchive.cpp:292
+#, qt-format
+msgctxt "KArchive|"
+msgid ""
+"Failed accessing the file %1 for adding to the archive. The error was: %2"
+msgstr "Arxivga qöşiş uçun %1 fayliga kirib bölmadi. Xatolik: %2"
+
+#: karchive.cpp:338
+#, qt-format
+msgctxt "KArchive|"
+msgid "Couldn't open file %1: %2"
+msgstr "%1 faylini oçib bölmadi: %2"
+
+#: karchive.cpp:372
+#, qt-format
+msgctxt "KArchive|"
+msgid "Directory %1 does not exist"
+msgstr "%1 katalogi mavjud emas"
+
+#: karchive.cpp:446
+#, qt-format
+msgctxt "KArchive|"
+msgid "Writing failed: %1"
+msgstr "Yoziş amalga oşmadi: %1"
+
+#: karchive_p.h:59
+msgctxt "QIODevice|"
+msgid "Unknown error"
+msgstr "Nomaʼlum xatolik"
+
+#: kcompressiondevice.cpp:514
+msgctxt "KCompressionDevice|"
+msgid "Could not write. Partition full?"
+msgstr "Yozib bölmadi. Qism tölib qolganmi?"
+
+#: krcc.cpp:82 krcc.cpp:89 krcc.cpp:96 krcc.cpp:103
+msgctxt "KRcc|"
+msgid "Cannot write to RCC file"
+msgstr "RCC fayliga yozib bölmaydi"
+
+#: krcc.cpp:116
+#, qt-format
+msgctxt "KRcc|"
+msgid "Unsupported mode %1"
+msgstr "Qöllab-quvvatlanmaydigan rejim: %1"
+
+#: krcc.cpp:123
+#, qt-format
+msgctxt "KRcc|"
+msgid "Failed to register resource %1 under prefix %2"
+msgstr "%1 resursini %2 prefiksi ostida röyxatdan ötkazib bölmadi"
+
+#: ktar.cpp:354
+#, qt-format
+msgctxt "KTar|"
+msgid "File %1 does not exist"
+msgstr "%1 fayli mavjud emas"
+
+#: ktar.cpp:361
+#, qt-format
+msgctxt "KTar|"
+msgid "Archive %1 is corrupt"
+msgstr "%1 arxivi buzilgan"
+
+#: ktar.cpp:365
+msgctxt "KTar|"
+msgid "Disk full"
+msgstr "Disk tölgan"
+
+#: ktar.cpp:399
+msgctxt "KTar|"
+msgid "Could not get underlying device"
+msgstr "Asosiy qurilmani olib bölmadi"
+
+#: ktar.cpp:415
+msgctxt "KTar|"
+msgid "Could not read tar header"
+msgstr "tar sarlavhasini öqib bölmadi"
+
+#: ktar.cpp:601 ktar.cpp:616
+#, qt-format
+msgctxt "KTar|"
+msgid "Failed to write back temp file: %1"
+msgstr "Vaqtinça faylni qayta yozib bölmadi: %1"
+
+#: ktar.cpp:632 ktar.cpp:637
+#, qt-format
+msgctxt "KTar|"
+msgid "Couldn't write end of archive: %1"
+msgstr "Arxiv oxirini yozib bölmadi: %1"
+
+#: ktar.cpp:684
+#, qt-format
+msgctxt "KTar|"
+msgid "Couldn't write alignment: %1"
+msgstr "Tekislaşni yozib bölmadi: %1"
+
+#: ktar.cpp:786 ktar.cpp:796
+#, qt-format
+msgctxt "KTar|"
+msgid "Couldn't write long link: %1"
+msgstr "Uzoq havolani yozib bölmadi: %1"
+
+#: ktar.cpp:817 ktar.cpp:900 ktar.cpp:969
+msgctxt "KTar|"
+msgid "Application error: TAR file must be open before being written into"
+msgstr "Ilova xatoligi: yozişdan oldin TAR fayli oçiq bölişi kerak"
+
+#: ktar.cpp:823
+msgctxt "KTar|"
+msgid "Application error: attempted to write into non-writable 7-Zip file"
+msgstr "Ilova xatoligi: yozib bölmaydigan 7-Zip fayliga yozişga urinildi"
+
+#: ktar.cpp:830
+#, qt-format
+msgctxt "KTar|"
+msgid "Application limitation: Can not add file larger than %1 bytes"
+msgstr "Ilova çeklovi: %1 baytdan katta faylni qöşib bölmaydi"
+
+#: ktar.cpp:884
+#, qt-format
+msgctxt "KTar|"
+msgid "Failed to write header: %1"
+msgstr "Sarlavhani yozib bölmadi: %1"
+
+#: ktar.cpp:906 ktar.cpp:975
+msgctxt "KTar|"
+msgid "Application error: attempted to write into non-writable TAR file"
+msgstr "Ilova xatoligi: yozib bölmaydigan TAR fayliga yozişga urinildi"
+
+#: kzip.cpp:698 kzip.cpp:723
+#, qt-format
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Unexpected end of file. (Error code: %1)"
+msgstr "Notöğri ZIP fayli. Faylning kutilmagan oxiri. (Xatolik kodi: %1)"
+
+#: kzip.cpp:749
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Negative name length"
+msgstr "Notöğri ZIP fayli. Nom uzunligi manfiy"
+
+#: kzip.cpp:754
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Name not completely read (#2)"
+msgstr "Notöğri ZIP fayli. Nom töliq öqilmadi (#2)"
+
+#: kzip.cpp:772
+msgctxt "KZip|"
+msgid "Invalid ZIP File. Broken ExtraField."
+msgstr "Notöğri ZIP fayli. ExtraField buzilgan."
+
+#: kzip.cpp:793 kzip.cpp:816
+msgctxt "KZip|"
+msgid "Could not seek to next header token"
+msgstr "Keyingi sarlavha tokeniga ötib bölmadi"
+
+#: kzip.cpp:808
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Unexpected end of file. (#5)"
+msgstr "Notöğri ZIP fayli. Faylning kutilmagan oxiri. (#5)"
+
+#: kzip.cpp:823
+msgctxt "KZip|"
+msgid "Could not seek to file compressed size"
+msgstr "Faylning siqilgan ölçamiga ötib bölmadi"
+
+#: kzip.cpp:839
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Unexpected end of file. (#1)"
+msgstr "Notöğri ZIP fayli. Faylning kutilmagan oxiri. (#1)"
+
+#: kzip.cpp:876
+msgctxt "KZip|"
+msgid ""
+"Invalid ZIP file, central entry too short (not long enough for valid entry)"
+msgstr ""
+"Notöğri ZIP fayli, markaziy yozuv juda qisqa (yaroqli yozuv uçun yetarliça "
+"uzun emas)"
+
+#: kzip.cpp:890
+msgctxt "KZip|"
+msgid "Invalid ZIP file, file path name length is zero"
+msgstr "Notöğri ZIP fayli, fayl yöli nomi uzunligi nolga teng"
+
+#: kzip.cpp:896
+#, qt-format
+msgctxt "KZip|"
+msgid ""
+"Invalid ZIP file, unable to read %1 + %2 bytes for filename and extra data "
+"at offset %3"
+msgstr ""
+"Notöğri ZIP fayli, %3 siljişda fayl nomi va qöşimça maʼlumotlar uçun %1 + %2 "
+"baytni öqib bölmadi"
+
+#: kzip.cpp:952
+#, qt-format
+msgctxt "KZip|"
+msgid ""
+"Invalid ZIP file, inconsistent Local Header Offset in Central Directory at %1"
+msgstr ""
+"Notöğri ZIP fayli, %1 da markaziy katalogdagi mahalliy sarlavha siljişi mos "
+"emas"
+
+#: kzip.cpp:987
+msgctxt "KZip|"
+msgid "Invalid ZIP file, found empty entry name"
+msgstr "Notöğri ZIP fayli, böş yozuv nomi topildi"
+
+#: kzip.cpp:1034
+#, qt-format
+msgctxt "KZip|"
+msgid "File %1 is in folder %2, but %3 is actually a file."
+msgstr "%1 fayli %2 jildida, ammo %3 aslida fayldir."
+
+#: kzip.cpp:1045
+msgctxt "KZip|"
+msgid "Could not seek to next entry"
+msgstr "Keyingi yozuvga ötib bölmadi"
+
+#: kzip.cpp:1074
+msgctxt "KZip|"
+msgid "Not a ZIP file, no Local File Header found."
+msgstr "ZIP fayl emas, mahalliy fayl sarlavhasi topilmadi."
+
+#: kzip.cpp:1078
+#, qt-format
+msgctxt "KZip|"
+msgid "Invalid ZIP file. Unrecognized header at offset %1"
+msgstr "Notöğri ZIP fayli. %1 siljişda tanilmagan sarlavha"
+
+#: kzip.cpp:1105
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not seek to next file header: %1"
+msgstr "Keyingi fayl sarlavhasiga ötib bölmadi: %1"
+
+#: kzip.cpp:1132 kzip.cpp:1142 kzip.cpp:1324
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not write file header: %1"
+msgstr "Fayl sarlavhasini yozib bölmadi: %1"
+
+#: kzip.cpp:1154
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not seek to Zip64 extra field: %1"
+msgstr "Zip64 qöşimça maydoniga ötib bölmadi: %1"
+
+#: kzip.cpp:1162
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not write Zip64 compressed size: %1"
+msgstr "Zip64 siqilgan ölçamini yozib bölmadi: %1"
+
+#: kzip.cpp:1367
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not write Zip64 EOCD record: %1"
+msgstr "Zip64 EOCD yozuvini yozib bölmadi: %1"
+
+#: kzip.cpp:1386
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not write Zip64 EOCD locator: %1"
+msgstr "Zip64 EOCD lokatorini yozib bölmadi: %1"
+
+#: kzip.cpp:1448
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not write central dir record: %1"
+msgstr "Markaziy katalog yozuvini yozib bölmadi: %1"
+
+#: kzip.cpp:1484
+msgctxt "KZip|"
+msgid "Application error: ZIP file must be open before being written into"
+msgstr "Ilova xatoligi: yozişdan oldin ZIP fayli oçiq bölişi kerak"
+
+#: kzip.cpp:1490
+msgctxt "KZip|"
+msgid "Application error: attempted to write into non-writable ZIP file"
+msgstr "Ilova xatoligi: yozib bölmaydigan ZIP fayliga yozişga urinildi"
+
+#: kzip.cpp:1496
+msgctxt "KZip|"
+msgid "Cannot create a device. Disk full?"
+msgstr "Qurilma yaratib bölmadi. Disk tölganmi?"
+
+#: kzip.cpp:1502
+msgctxt "KZip|"
+msgid "Cannot seek in ZIP file. Disk full?"
+msgstr "ZIP faylida siljib bölmadi. Disk tölganmi?"
+
+#: kzip.cpp:1658
+msgctxt "KZip|"
+msgid "Could not write to the archive. Disk full?"
+msgstr "Arxivga yozib bölmadi. Disk tölganmi?"
+
+#: kzip.cpp:1677
+#, qt-format
+msgctxt "KZip|"
+msgid "Could not open compression device: %1"
+msgstr "Siqiş qurilmasini oçib bölmadi: %1"
+
+#: kzip.cpp:1760
+msgctxt "KZip|"
+msgid "No file or device"
+msgstr "Fayl yoki qurilma yöq"
+
+#: kzip.cpp:1777
+#, qt-format
+msgctxt "KZip|"
+msgid "Error writing data chunk: %1"
+msgstr "Maʼlumot bölagini yozişda xatolik: %1"
+
+#: kzip.cpp:1790
+#, qt-format
+msgctxt "KZip|"
+msgid "Error writing data: %1"
+msgstr "Maʼlumotlarni yozişda xatolik: %1"
