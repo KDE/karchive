@@ -2420,10 +2420,12 @@ class CountingBuffer : public QBuffer
 {
 public:
     qint64 bytesRead = 0;
+    qint64 largestRead = 0;
 
 protected:
     qint64 readData(char *data, qint64 maxSize) override
     {
+        largestRead = std::max(largestRead, maxSize);
         const qint64 n = QBuffer::readData(data, maxSize);
         if (n > 0) {
             bytesRead += n;
@@ -2469,6 +2471,38 @@ void KArchiveTest::test7ZipListingDecodesNoFileData()
     QVERIFY(device.bytesRead >= content.size());
 
     QVERIFY(reader.close());
+}
+
+void KArchiveTest::test7ZipPackSizePastEnd()
+{
+    // The header declares a packed stream of 1 GiB in a file of 91 bytes
+    QFile fixture(QFINDTESTDATA("data/7z_pack_size_past_end.7z"));
+    QVERIFY(fixture.open(QIODevice::ReadOnly));
+
+    CountingBuffer device;
+    device.setData(fixture.readAll());
+    K7Zip k7zip(&device);
+    QVERIFY(k7zip.open(QIODevice::ReadOnly));
+
+    const KArchiveFile *file = k7zip.directory()->file(QStringLiteral("file.txt"));
+    QVERIFY(file);
+    QVERIFY(file->data().isEmpty());
+    QVERIFY(device.largestRead < 1024 * 1024);
+
+    QVERIFY(k7zip.close());
+}
+
+void KArchiveTest::test7ZipNextHeaderPastEnd()
+{
+    // The start header declares a next header of 1 GiB in a file of 83 bytes
+    QFile fixture(QFINDTESTDATA("data/7z_next_header_past_end.7z"));
+    QVERIFY(fixture.open(QIODevice::ReadOnly));
+
+    CountingBuffer device;
+    device.setData(fixture.readAll());
+    K7Zip k7zip(&device);
+    QVERIFY(!k7zip.open(QIODevice::ReadOnly));
+    QVERIFY(device.largestRead < 1024 * 1024);
 }
 
 void KArchiveTest::test7ZipReadWriteKeepsTheFiles()

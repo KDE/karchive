@@ -151,6 +151,8 @@ private Q_SLOTS:
     void test7ZipCoderProperty0xFF();
     void test7ZipLargeUnpackSize();
     void test7ZipListingDecodesNoFileData();
+    void test7ZipPackSizePastEnd();
+    void test7ZipNextHeaderPastEnd();
     void test7ZipReadWriteKeepsTheFiles();
     void test7ZipFileNameEndsInSlash();
     void test7ZipOssFuzzIssues_data();

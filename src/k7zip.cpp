@@ -1962,6 +1962,11 @@ QByteArray K7Zip::K7ZipPrivate::readAndDecodePackedStreams(bool readMainStreamIn
                 return QByteArray();
             }
             QIODevice *dev = q->device();
+            const qint64 deviceSize = dev->size();
+            if (deviceSize < 0 || startPos > static_cast<quint64>(deviceSize) || size > static_cast<quint64>(deviceSize) - startPos) {
+                qCWarning(KArchiveLog) << "Packed stream goes past the end of the file. Open a bug if this is a genuine file." << startPos << size;
+                return QByteArray();
+            }
             if (!dev->seek(startPos)) {
                 qCWarning(KArchiveLog) << "Failed to seek to packed stream at" << startPos;
                 return QByteArray();
@@ -2728,6 +2733,12 @@ bool K7Zip::openArchive(QIODevice::OpenMode mode)
 
     if ((qint64)nextHeaderOffset < 0) {
         setErrorString(tr("Next header size is less than zero"));
+        return false;
+    }
+
+    const quint64 deviceSize = dev->size() < 32 ? 0 : static_cast<quint64>(dev->size()) - 32;
+    if (nextHeaderOffset > deviceSize || nextHeaderSize > deviceSize - nextHeaderOffset) {
+        setErrorString(tr("Next header goes past the end of the file"));
         return false;
     }
 
