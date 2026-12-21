@@ -19,6 +19,8 @@
 ################################################################################
 */
 
+#pragma once
+
 #include <karchive.h>
 
 inline void traverseArchive(const KArchiveDirectory *dir, const QString &path = QString())
