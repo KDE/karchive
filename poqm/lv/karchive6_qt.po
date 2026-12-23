@@ -1,9 +1,10 @@
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-10-15 12:18+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -126,7 +127,7 @@ msgstr "Rakstīšanas kļūda"
 #: k7zip.cpp:3256
 msgctxt "K7Zip|"
 msgid "Failed while encoding header"
-msgstr "Neizdevās šifrēt galveni"
+msgstr "Neizdevās kodēt galveni"
 
 #: k7zip.cpp:3300
 msgctxt "K7Zip|"
@@ -142,7 +143,7 @@ msgstr ""
 #: k7zip.cpp:3330 k7zip.cpp:3422
 msgctxt "K7Zip|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-zip“ datnē"
+msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
 
 #: kar.cpp:50 kar.cpp:57 kar.cpp:64 kar.cpp:71
 msgctxt "KAr|"
@@ -195,7 +196,7 @@ msgstr "Nevarēja atvērt ierīci režīmā „%1“"
 #, qt-format
 msgctxt "KArchive|"
 msgid "QSaveFile creation for %1 failed: %2"
-msgstr "Neizdevās „QSaveFile“ izveide attiecība uz „%1“: %2"
+msgstr "Neizdevās izveidot „QSaveFile“ datnei „%1“: %2"
 
 #: karchive.cpp:229
 #, qt-format
@@ -225,7 +226,7 @@ msgstr "Neizdevās piekļūt datnei „%1“, lai to pievienotu arhīvam. Kļūd
 #, qt-format
 msgctxt "KArchive|"
 msgid "Couldn't open file %1: %2"
-msgstr " Neizdevās atvērts datni „%1“: %2"
+msgstr "Neizdevās atvērt datni „%1“: %2"
 
 #: karchive.cpp:372
 #, qt-format
@@ -300,12 +301,10 @@ msgid "Failed to write back temp file: %1"
 msgstr "Neizdevās pārrakstīt pagaidu datni: %1"
 
 #: ktar.cpp:632 ktar.cpp:637
-#, fuzzy, qt-format
-#| msgctxt "KTar|"
-#| msgid "Couldn't write alignment: %1"
+#, qt-format
 msgctxt "KTar|"
 msgid "Couldn't write end of archive: %1"
-msgstr "Neizdevās rakstīt līdzinājumu: %1"
+msgstr "Neizdevās ierakstīt arhīva beigas: %1"
 
 #: ktar.cpp:684
 #, qt-format
@@ -327,7 +326,7 @@ msgstr "Programmas kļūda: TAR datnei ir jābūt atvērtai, lai tajā rakstītu
 #: ktar.cpp:823
 msgctxt "KTar|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-zip“ datnē"
+msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
 
 #: ktar.cpp:830
 #, qt-format
@@ -387,7 +386,7 @@ msgstr "Neizdevās atrast saspiesto datnes izmēru"
 #: kzip.cpp:839
 msgctxt "KZip|"
 msgid "Invalid ZIP file. Unexpected end of file. (#1)"
-msgstr "Nederīga ZIP datne. Nederīgas datnes beigas. (#1)"
+msgstr "Nederīga ZIP datne. Negaidītas datnes beigas. (#1)"
 
 #: kzip.cpp:876
 msgctxt "KZip|"
@@ -410,7 +409,7 @@ msgid ""
 "at offset %3"
 msgstr ""
 "Nederīga ZIP datne. Neizdodas nolasīt %1 + %2 baitus datnes nosaukumam un "
-"papildu datnes pie nobīdes %3"
+"papildu datiem pie nobīdes %3"
 
 #: kzip.cpp:952
 #, qt-format
@@ -418,8 +417,8 @@ msgctxt "KZip|"
 msgid ""
 "Invalid ZIP file, inconsistent Local Header Offset in Central Directory at %1"
 msgstr ""
-"Nederīga ZIP datne, nekonsekventa lokālās galvenes nobīde centrālajā mapē "
-"pie %1"
+"Nederīga ZIP datne, nekonsekventa lokālās galvenes nobīde centrālajā "
+"direktorijā pie %1"
 
 #: kzip.cpp:987
 msgctxt "KZip|"
@@ -430,7 +429,7 @@ msgstr "Nederīga ZIP datne, atrasts tukšs ieraksta nosaukums"
 #, qt-format
 msgctxt "KZip|"
 msgid "File %1 is in folder %2, but %3 is actually a file."
-msgstr "Datne „%1“ atrodas mapē „%2“, bet „%3“ patiesībā ir arhīvs."
+msgstr "Datne „%1“ atrodas mapē „%2“, bet „%3“ patiesībā ir datne."
 
 #: kzip.cpp:1045
 msgctxt "KZip|"
@@ -488,7 +487,7 @@ msgstr "Neizdevās ierakstīt ZIP64 EOCD lokatoru: %1"
 #, qt-format
 msgctxt "KZip|"
 msgid "Could not write central dir record: %1"
-msgstr "Neizdevās rakstīt centrālo „dir“ ierakstu: %1"
+msgstr "Neizdevās ierakstīt centrālās direktorijas ierakstu: %1"
 
 #: kzip.cpp:1484
 msgctxt "KZip|"
@@ -537,7 +536,7 @@ msgstr "Kļūda, ierakstot datgrupu: %1"
 #, qt-format
 msgctxt "KZip|"
 msgid "Error writing data: %1"
-msgstr "Kļūda ierakstot datus: %1"
+msgstr "Kļūda, ierakstot datus: %1"
 
 #~ msgctxt "KZip|"
 #~ msgid "Invalid ZIP file. Unexpected end of file."
