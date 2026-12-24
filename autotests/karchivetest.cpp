@@ -2388,6 +2388,27 @@ void KArchiveTest::test7ZipCoderProperty0xFF()
     QVERIFY(k7zip.close());
 }
 
+void KArchiveTest::test7ZipTooManyFiles()
+{
+    // The header declares 10 million files, but holds only one
+    const QString path = QFINDTESTDATA("data/7z_too_many_files.7z");
+    QVERIFY(!path.isEmpty());
+
+    K7Zip k7zip(path);
+    QVERIFY(!k7zip.open(QIODevice::ReadOnly));
+    QVERIFY2(k7zip.errorString().contains(QLatin1String("10000000")), qPrintable(k7zip.errorString()));
+}
+
+void KArchiveTest::test7ZipTooManySubstreams()
+{
+    // The header declares 10 million substreams, but holds no sizes for them
+    const QString path = QFINDTESTDATA("data/7z_too_many_substreams.7z");
+    QVERIFY(!path.isEmpty());
+
+    K7Zip k7zip(path);
+    QVERIFY(!k7zip.open(QIODevice::ReadOnly));
+}
+
 // This test was added to verify that K7ZipPrivate::readNumber() decodes values
 // which do not fit in 32 bits. The archive holds 2 GiB of zeros, so the unpack
 // size stored in its header is 0x80000000. Before the fix the byte carrying bit

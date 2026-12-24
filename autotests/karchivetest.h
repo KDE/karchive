@@ -149,6 +149,8 @@ private Q_SLOTS:
     void test7ZipMultipleNamelessFiles();
     void test7ZipReadNumber();
     void test7ZipCoderProperty0xFF();
+    void test7ZipTooManyFiles();
+    void test7ZipTooManySubstreams();
     void test7ZipLargeUnpackSize();
     void test7ZipListingDecodesNoFileData();
     void test7ZipPackSizePastEnd();

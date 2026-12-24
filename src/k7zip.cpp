@@ -1147,11 +1147,18 @@ bool K7Zip::K7ZipPrivate::readSubStreamsInfo()
         }
     }
 
+    // Every substream but the last of a folder has its size in the header
+    quint64 maxSizes = end - pos;
     for (int i = 0; i < numUnpackStreamsInFolders.size(); i++) {
         quint64 numSubstreams = numUnpackStreamsInFolders.at(i);
         if (numSubstreams == 0) {
             continue;
         }
+        if (numSubstreams - 1 > maxSizes) {
+            qCWarning(KArchiveLog) << "More substreams than the header can hold. Open a bug if this is a genuine file." << numSubstreams;
+            return false;
+        }
+        maxSizes -= numSubstreams - 1;
         quint64 sum = 0;
         if (type == kSize) {
             for (quint64 j = 1; j < numSubstreams; j++) {
@@ -2860,6 +2867,14 @@ bool K7Zip::openArchive(QIODevice::OpenMode mode)
         setErrorString(tr("Archive has %1 files which is more than the supported amount (%2)").arg(fileNumFiles).arg(MAX_FILE_NUMBER));
         return false;
     }
+
+    // Every file has a substream or a bit in kEmptyStream
+    const quint64 maxFiles = d->unpackSizes.size() + 8 * (d->end - d->pos);
+    if (fileNumFiles > maxFiles) {
+        setErrorString(tr("Archive has %1 files which is more than its header can hold (%2)").arg(fileNumFiles).arg(maxFiles));
+        return false;
+    }
+
     const int numFiles = static_cast<int>(fileNumFiles);
     for (int i = 0; i < numFiles; ++i) {
         d->fileInfos.append(new FileInfo);
