@@ -2505,6 +2505,36 @@ void KArchiveTest::test7ZipNextHeaderPastEnd()
     QVERIFY(device.largestRead < 1024 * 1024);
 }
 
+void KArchiveTest::test7ZipInCompressionDevice()
+{
+    // KCompressionDevice does not know the uncompressed size
+    QFile fixture(QFINDTESTDATA("data/7z_coder_test_copy.7z"));
+    QVERIFY(fixture.open(QIODevice::ReadOnly));
+
+    QBuffer compressed;
+    {
+        KCompressionDevice writer(&compressed, false, KCompressionDevice::GZip);
+        QVERIFY(writer.open(QIODevice::WriteOnly));
+        const QByteArray data = fixture.readAll();
+        QCOMPARE(writer.write(data), data.size());
+    }
+
+    KCompressionDevice device(&compressed, false, KCompressionDevice::GZip);
+    QVERIFY(device.open(QIODevice::ReadOnly));
+    QCOMPARE(device.size(), 0);
+
+    K7Zip k7zip(&device);
+    QVERIFY2(k7zip.open(QIODevice::ReadOnly), qPrintable(k7zip.errorString()));
+
+    K7Zip expected(fixture.fileName());
+    QVERIFY(expected.open(QIODevice::ReadOnly));
+    QCOMPARE(k7zip.directory()->entries(), expected.directory()->entries());
+    const QString name = expected.directory()->entries().constFirst();
+    QVERIFY(expected.directory()->file(name));
+    QVERIFY(!expected.directory()->file(name)->data().isEmpty());
+    QCOMPARE(k7zip.directory()->file(name)->data(), expected.directory()->file(name)->data());
+}
+
 void KArchiveTest::test7ZipReadWriteKeepsTheFiles()
 {
     // No symlink in the archive: decoding one is what opening needs the file data for.
