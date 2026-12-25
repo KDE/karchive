@@ -13,37 +13,42 @@ msgstr ""
 "X-Generator: Lokalize 26.08.2\n"
 "X-Qt-Contexts: true\n"
 
-#: k7zip.cpp:2679
+#: k7zip.cpp:2684
 msgctxt "K7Zip|"
 msgid "Could not get underlying device"
 msgstr "Impossibile ottenere il dispositivo sottostante"
 
-#: k7zip.cpp:2687
+#: k7zip.cpp:2692
 msgctxt "K7Zip|"
 msgid "Read header failed"
 msgstr "Lettura dell'intestazione non riuscita"
 
-#: k7zip.cpp:2693
+#: k7zip.cpp:2698
 msgctxt "K7Zip|"
 msgid "Check signature failed"
 msgstr "Verifica della firma non riuscita"
 
-#: k7zip.cpp:2716
+#: k7zip.cpp:2721
 msgctxt "K7Zip|"
 msgid "Bad CRC"
 msgstr "CRC errato"
 
-#: k7zip.cpp:2725
+#: k7zip.cpp:2730
 msgctxt "K7Zip|"
 msgid "Next header size is too big"
 msgstr "La dimensione dell'intestazione successiva è troppo grande"
 
-#: k7zip.cpp:2730
+#: k7zip.cpp:2735
 msgctxt "K7Zip|"
 msgid "Next header size is less than zero"
 msgstr "La dimensione dell'intestazione successiva è inferiore a zero"
 
 #: k7zip.cpp:2741
+msgctxt "K7Zip|"
+msgid "Next header goes past the end of the file"
+msgstr ""
+
+#: k7zip.cpp:2752
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Failed read next header size; should read %1, read %2"
@@ -51,42 +56,42 @@ msgstr ""
 "Impossibile leggere la dimensione dell'intestazione successiva; dovrebbe "
 "leggere %1, letto %2"
 
-#: k7zip.cpp:2754
+#: k7zip.cpp:2765
 msgctxt "K7Zip|"
 msgid "Bad next header CRC"
 msgstr "CRC dell'intestazione successiva non valido"
 
-#: k7zip.cpp:2762
+#: k7zip.cpp:2773
 msgctxt "K7Zip|"
 msgid "Error in header"
 msgstr "Errore nell'intestazione"
 
-#: k7zip.cpp:2780 k7zip.cpp:2813
+#: k7zip.cpp:2791 k7zip.cpp:2824
 msgctxt "K7Zip|"
 msgid "Password needed for this archive"
 msgstr "Password richiesta per questo archivio"
 
-#: k7zip.cpp:2786
+#: k7zip.cpp:2797
 msgctxt "K7Zip|"
 msgid "Wrong header type"
 msgstr "Tipo di intestazione errato"
 
-#: k7zip.cpp:2796 k7zip.cpp:2802
+#: k7zip.cpp:2807 k7zip.cpp:2813
 msgctxt "K7Zip|"
 msgid "Not implemented"
 msgstr "Non implementato"
 
-#: k7zip.cpp:2808
+#: k7zip.cpp:2819
 msgctxt "K7Zip|"
 msgid "Error while reading main streams information"
 msgstr "Errore durante la lettura delle informazioni sui flussi principali"
 
-#: k7zip.cpp:2831
+#: k7zip.cpp:2842
 msgctxt "K7Zip|"
 msgid "Error while reading header"
 msgstr "Errore durante la lettura dell'intestazione"
 
-#: k7zip.cpp:2839 k7zip.cpp:2847
+#: k7zip.cpp:2850 k7zip.cpp:2858
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than the supported amount (%2)"
@@ -94,22 +99,22 @@ msgstr ""
 "L'archivio contiene %1 file, ovvero una quantità superiore a quella "
 "supportata (%2)"
 
-#: k7zip.cpp:2905
+#: k7zip.cpp:2916
 msgctxt "K7Zip|"
 msgid "Error reading modification time"
 msgstr "Errore durante la lettura dell'ora di modifica"
 
-#: k7zip.cpp:2951
+#: k7zip.cpp:2962
 msgctxt "K7Zip|"
 msgid "Error reading MTime"
 msgstr "Errore di lettura MTime"
 
-#: k7zip.cpp:2958
+#: k7zip.cpp:2969
 msgctxt "K7Zip|"
 msgid "Invalid"
 msgstr "Non valido"
 
-#: k7zip.cpp:2982
+#: k7zip.cpp:2993
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Read size failed (checkRecordsSize: %1, d->pos - ppp: %2, size: %3)"
@@ -117,34 +122,34 @@ msgstr ""
 "Dimensione di lettura non riuscita (checkRecordsSize: %1, d->pos - ppp: %2, "
 "dimensione: %3)"
 
-#: k7zip.cpp:3028
+#: k7zip.cpp:3039
 msgctxt "K7Zip|"
 msgid "contents"
 msgstr "contenuti"
 
-#: k7zip.cpp:3226
+#: k7zip.cpp:3237
 msgctxt "K7Zip|"
 msgid "Write error"
 msgstr "Errore di scrittura"
 
-#: k7zip.cpp:3256
+#: k7zip.cpp:3267
 msgctxt "K7Zip|"
 msgid "Failed while encoding header"
 msgstr "Errore durante la codifica dell'intestazione"
 
-#: k7zip.cpp:3300
+#: k7zip.cpp:3311
 msgctxt "K7Zip|"
 msgid "No file currently selected"
 msgstr "Nessun file attualmente selezionato"
 
-#: k7zip.cpp:3324 k7zip.cpp:3376 k7zip.cpp:3416
+#: k7zip.cpp:3335 k7zip.cpp:3387 k7zip.cpp:3427
 msgctxt "K7Zip|"
 msgid "Application error: 7-Zip file must be open before being written into"
 msgstr ""
 "Errore dell'applicazione: il file 7-Zip deve essere aperto prima di essere "
 "scritto"
 
-#: k7zip.cpp:3330 k7zip.cpp:3422
+#: k7zip.cpp:3341 k7zip.cpp:3433
 msgctxt "K7Zip|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
 msgstr ""

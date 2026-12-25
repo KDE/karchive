@@ -13,132 +13,137 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: k7zip.cpp:2679
+#: k7zip.cpp:2684
 msgctxt "K7Zip|"
 msgid "Could not get underlying device"
 msgstr "Non poteva obtener dispositivo subjacente"
 
-#: k7zip.cpp:2687
+#: k7zip.cpp:2692
 msgctxt "K7Zip|"
 msgid "Read header failed"
 msgstr "Lectura de capite falleva"
 
-#: k7zip.cpp:2693
+#: k7zip.cpp:2698
 msgctxt "K7Zip|"
 msgid "Check signature failed"
 msgstr "Verifica de signatura falleva"
 
-#: k7zip.cpp:2716
+#: k7zip.cpp:2721
 msgctxt "K7Zip|"
 msgid "Bad CRC"
 msgstr "Mal CRC"
 
-#: k7zip.cpp:2725
+#: k7zip.cpp:2730
 msgctxt "K7Zip|"
 msgid "Next header size is too big"
 msgstr "Grandor de proxime capite es troppo grande"
 
-#: k7zip.cpp:2730
+#: k7zip.cpp:2735
 msgctxt "K7Zip|"
 msgid "Next header size is less than zero"
 msgstr "Grandor de proxime capite es minus que zero"
 
 #: k7zip.cpp:2741
+msgctxt "K7Zip|"
+msgid "Next header goes past the end of the file"
+msgstr ""
+
+#: k7zip.cpp:2752
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Failed read next header size; should read %1, read %2"
 msgstr "Falleva a leger grandor de proxime capite: deberea leger %1, legite %2"
 
-#: k7zip.cpp:2754
+#: k7zip.cpp:2765
 msgctxt "K7Zip|"
 msgid "Bad next header CRC"
 msgstr "Mal CRC de proxime capite"
 
-#: k7zip.cpp:2762
+#: k7zip.cpp:2773
 msgctxt "K7Zip|"
 msgid "Error in header"
 msgstr "Error in capite"
 
-#: k7zip.cpp:2780 k7zip.cpp:2813
+#: k7zip.cpp:2791 k7zip.cpp:2824
 msgctxt "K7Zip|"
 msgid "Password needed for this archive"
 msgstr "Il necessita un contrasigno per iste archivo"
 
-#: k7zip.cpp:2786
+#: k7zip.cpp:2797
 msgctxt "K7Zip|"
 msgid "Wrong header type"
 msgstr "Typo de capite errate"
 
-#: k7zip.cpp:2796 k7zip.cpp:2802
+#: k7zip.cpp:2807 k7zip.cpp:2813
 msgctxt "K7Zip|"
 msgid "Not implemented"
 msgstr "Non actuate"
 
-#: k7zip.cpp:2808
+#: k7zip.cpp:2819
 msgctxt "K7Zip|"
 msgid "Error while reading main streams information"
 msgstr "Error durante que lege information de fluxos (streams) principal"
 
-#: k7zip.cpp:2831
+#: k7zip.cpp:2842
 msgctxt "K7Zip|"
 msgid "Error while reading header"
 msgstr "Error durante que lege capite"
 
-#: k7zip.cpp:2839 k7zip.cpp:2847
+#: k7zip.cpp:2850 k7zip.cpp:2858
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Archive ha %1 files le qual es plus que le amonta supportate (%2)"
 
-#: k7zip.cpp:2905
+#: k7zip.cpp:2916
 msgctxt "K7Zip|"
 msgid "Error reading modification time"
 msgstr "Error a leger tempore de modification"
 
-#: k7zip.cpp:2951
+#: k7zip.cpp:2962
 msgctxt "K7Zip|"
 msgid "Error reading MTime"
 msgstr "Error a leger MTime"
 
-#: k7zip.cpp:2958
+#: k7zip.cpp:2969
 msgctxt "K7Zip|"
 msgid "Invalid"
 msgstr "Invalide"
 
-#: k7zip.cpp:2982
+#: k7zip.cpp:2993
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Read size failed (checkRecordsSize: %1, d->pos - ppp: %2, size: %3)"
 msgstr ""
 "Falleva a leger grandor (checkRecordsSize: %1, d->pos - ppp: %2, grandor: %3)"
 
-#: k7zip.cpp:3028
+#: k7zip.cpp:3039
 msgctxt "K7Zip|"
 msgid "contents"
 msgstr "contentos"
 
-#: k7zip.cpp:3226
+#: k7zip.cpp:3237
 msgctxt "K7Zip|"
 msgid "Write error"
 msgstr "Error de scriptura"
 
-#: k7zip.cpp:3256
+#: k7zip.cpp:3267
 msgctxt "K7Zip|"
 msgid "Failed while encoding header"
 msgstr "Falleva durante que codificava capite"
 
-#: k7zip.cpp:3300
+#: k7zip.cpp:3311
 msgctxt "K7Zip|"
 msgid "No file currently selected"
 msgstr "Nulle file currentemente seligite"
 
-#: k7zip.cpp:3324 k7zip.cpp:3376 k7zip.cpp:3416
+#: k7zip.cpp:3335 k7zip.cpp:3387 k7zip.cpp:3427
 msgctxt "K7Zip|"
 msgid "Application error: 7-Zip file must be open before being written into"
 msgstr ""
 "Error de application: file7-Zip debe esser aperite ante que on scribe in illo"
 
-#: k7zip.cpp:3330 k7zip.cpp:3422
+#: k7zip.cpp:3341 k7zip.cpp:3433
 msgctxt "K7Zip|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
 msgstr ""

@@ -13,131 +13,136 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 26.08.0\n"
 
-#: k7zip.cpp:2679
+#: k7zip.cpp:2684
 msgctxt "K7Zip|"
 msgid "Could not get underlying device"
 msgstr "Altındaki aygıt alınamadı"
 
-#: k7zip.cpp:2687
+#: k7zip.cpp:2692
 msgctxt "K7Zip|"
 msgid "Read header failed"
 msgstr "Üst bilgi okunamadı"
 
-#: k7zip.cpp:2693
+#: k7zip.cpp:2698
 msgctxt "K7Zip|"
 msgid "Check signature failed"
 msgstr "İmzayı denetleme başarısız"
 
-#: k7zip.cpp:2716
+#: k7zip.cpp:2721
 msgctxt "K7Zip|"
 msgid "Bad CRC"
 msgstr "Hatalı CRC"
 
-#: k7zip.cpp:2725
+#: k7zip.cpp:2730
 msgctxt "K7Zip|"
 msgid "Next header size is too big"
 msgstr "Sonraki üst bilgi boyutu pek büyük"
 
-#: k7zip.cpp:2730
+#: k7zip.cpp:2735
 msgctxt "K7Zip|"
 msgid "Next header size is less than zero"
 msgstr "Sonraki üst bilgi boyutu sıfırdan küçük"
 
 #: k7zip.cpp:2741
+msgctxt "K7Zip|"
+msgid "Next header goes past the end of the file"
+msgstr ""
+
+#: k7zip.cpp:2752
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Failed read next header size; should read %1, read %2"
 msgstr "Sonraki üst bilgi boyutunu okuma başarısız; %1 okumalıydı, %2 okudu"
 
-#: k7zip.cpp:2754
+#: k7zip.cpp:2765
 msgctxt "K7Zip|"
 msgid "Bad next header CRC"
 msgstr "Sonraki CRC üst bilgisi hatalı"
 
-#: k7zip.cpp:2762
+#: k7zip.cpp:2773
 msgctxt "K7Zip|"
 msgid "Error in header"
 msgstr "Üst bilgide hata"
 
-#: k7zip.cpp:2780 k7zip.cpp:2813
+#: k7zip.cpp:2791 k7zip.cpp:2824
 msgctxt "K7Zip|"
 msgid "Password needed for this archive"
 msgstr "Bu arşiv için parola gerekiyor"
 
-#: k7zip.cpp:2786
+#: k7zip.cpp:2797
 msgctxt "K7Zip|"
 msgid "Wrong header type"
 msgstr "Yanlış üst bilgi türü"
 
-#: k7zip.cpp:2796 k7zip.cpp:2802
+#: k7zip.cpp:2807 k7zip.cpp:2813
 msgctxt "K7Zip|"
 msgid "Not implemented"
 msgstr "Gerçeklenmedi"
 
-#: k7zip.cpp:2808
+#: k7zip.cpp:2819
 msgctxt "K7Zip|"
 msgid "Error while reading main streams information"
 msgstr "Ana akış bilgisi okunurken hata"
 
-#: k7zip.cpp:2831
+#: k7zip.cpp:2842
 msgctxt "K7Zip|"
 msgid "Error while reading header"
 msgstr "Üst bilgi okunurken hata"
 
-#: k7zip.cpp:2839 k7zip.cpp:2847
+#: k7zip.cpp:2850 k7zip.cpp:2858
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Arşivde, desteklenen miktardan (%2) daha fazla olan %1 dosya var"
 
-#: k7zip.cpp:2905
+#: k7zip.cpp:2916
 msgctxt "K7Zip|"
 msgid "Error reading modification time"
 msgstr "Değiştirme zamanı okunurken hata"
 
-#: k7zip.cpp:2951
+#: k7zip.cpp:2962
 msgctxt "K7Zip|"
 msgid "Error reading MTime"
 msgstr "MTime okunurken hata"
 
-#: k7zip.cpp:2958
+#: k7zip.cpp:2969
 msgctxt "K7Zip|"
 msgid "Invalid"
 msgstr "Geçersiz"
 
-#: k7zip.cpp:2982
+#: k7zip.cpp:2993
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Read size failed (checkRecordsSize: %1, d->pos - ppp: %2, size: %3)"
 msgstr ""
 "Boyutu okuma başarısız (checkRecordsSize: %1, d->pos - ppp: %2, boyut: %3)"
 
-#: k7zip.cpp:3028
+#: k7zip.cpp:3039
 msgctxt "K7Zip|"
 msgid "contents"
 msgstr "içerik"
 
-#: k7zip.cpp:3226
+#: k7zip.cpp:3237
 msgctxt "K7Zip|"
 msgid "Write error"
 msgstr "Yazma hatası"
 
-#: k7zip.cpp:3256
+#: k7zip.cpp:3267
 msgctxt "K7Zip|"
 msgid "Failed while encoding header"
 msgstr "Üst bilgiyi kodlama başarısız"
 
-#: k7zip.cpp:3300
+#: k7zip.cpp:3311
 msgctxt "K7Zip|"
 msgid "No file currently selected"
 msgstr "Şu anda seçili dosya yok"
 
-#: k7zip.cpp:3324 k7zip.cpp:3376 k7zip.cpp:3416
+#: k7zip.cpp:3335 k7zip.cpp:3387 k7zip.cpp:3427
 msgctxt "K7Zip|"
 msgid "Application error: 7-Zip file must be open before being written into"
 msgstr "Uygulama hatası: 7-Zip dosyası, içine yazılmadan önce açılmış olmalı"
 
-#: k7zip.cpp:3330 k7zip.cpp:3422
+#: k7zip.cpp:3341 k7zip.cpp:3433
 msgctxt "K7Zip|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
 msgstr "Uygulama hatası: Yazılamaz 7-Zip dosyasına yazmaya çalışıldı"
