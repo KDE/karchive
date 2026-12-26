@@ -9,7 +9,7 @@
 #ifndef KARCHIVEFILE_H
 #define KARCHIVEFILE_H
 
-#include <karchiveentry.h>
+#include "karchiveentry.h"
 
 class KArchiveFilePrivate;
 /*!

@@ -16,7 +16,7 @@
 #include <QString>
 #include <QStringList>
 
-#include <karchiveentry.h>
+#include "karchiveentry.h"
 
 class KArchiveDirectoryPrivate;
 class KArchiveFile;
