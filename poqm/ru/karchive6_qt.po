@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-02 07:45+0200\n"
+"PO-Revision-Date: 2026-12-25 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -48,7 +48,7 @@ msgstr "Размер следующего заголовка меньше нул
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "Следующий заголовок выходит за конец файла"
 
 #: k7zip.cpp:2752
 #, qt-format

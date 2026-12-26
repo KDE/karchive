@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-03 21:45+0300\n"
+"PO-Revision-Date: 2026-12-25 23:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: k7zip.cpp:2684
 msgctxt "K7Zip|"
@@ -46,7 +46,7 @@ msgstr "Sonraki üst bilgi boyutu sıfırdan küçük"
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "Sonraki üst bilgi, dosyanın sonundan öteye gidiyor"
 
 #: k7zip.cpp:2752
 #, qt-format

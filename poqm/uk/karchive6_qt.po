@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-02 09:02+0200\n"
+"PO-Revision-Date: 2026-12-25 13:54+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -47,7 +47,7 @@ msgstr "Розмір наступного заголовка є від'ємни�
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "Наступний заголовок виходить за кінець файла"
 
 #: k7zip.cpp:2752
 #, qt-format

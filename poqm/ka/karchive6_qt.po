@@ -46,7 +46,7 @@ msgstr "შემდეგი თავსართის ზომა ნულ
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "შემდეგი თავსართი ფაილის ბოლოში იქნება"
 
 #: k7zip.cpp:2752
 #, qt-format

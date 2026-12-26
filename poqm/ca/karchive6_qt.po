@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: karchive\n"
-"PO-Revision-Date: 2026-11-11 18:47+0100\n"
+"PO-Revision-Date: 2026-12-25 10:52+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -51,7 +51,7 @@ msgstr "La mida de la capçalera següent és inferior a zero"
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "La capçalera següent va més enllà del final del fitxer"
 
 #: k7zip.cpp:2752
 #, qt-format

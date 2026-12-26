@@ -3,17 +3,18 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
+"X-Qt-Contexts: true\n"
 
 #: k7zip.cpp:2684
 msgctxt "K7Zip|"
@@ -143,12 +144,12 @@ msgstr "Nav atlasīta datne"
 msgctxt "K7Zip|"
 msgid "Application error: 7-Zip file must be open before being written into"
 msgstr ""
-"Programmas kļūda: „7-Zip“ datnei ir jābūt atvērtai, lai tajā varētu rakstīt"
+"Lietotnes kļūda: „7-Zip“ datnei ir jābūt atvērtai, lai tajā varētu rakstīt"
 
 #: k7zip.cpp:3341 k7zip.cpp:3433
 msgctxt "K7Zip|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
+msgstr "Lietotnes kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
 
 #: kar.cpp:50 kar.cpp:57 kar.cpp:64 kar.cpp:71
 msgctxt "KAr|"
@@ -326,19 +327,19 @@ msgstr "Neizdevās rakstīt garo saiti: %1"
 #: ktar.cpp:817 ktar.cpp:900 ktar.cpp:969
 msgctxt "KTar|"
 msgid "Application error: TAR file must be open before being written into"
-msgstr "Programmas kļūda: TAR datnei ir jābūt atvērtai, lai tajā rakstītu"
+msgstr "Lietotnes kļūda: TAR datnei ir jābūt atvērtai, lai tajā rakstītu"
 
 #: ktar.cpp:823
 msgctxt "KTar|"
 msgid "Application error: attempted to write into non-writable 7-Zip file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
+msgstr "Lietotnes kļūda: mēģinājums rakstīt nerakstāmā „7-Zip“ datnē"
 
 #: ktar.cpp:830
 #, qt-format
 msgctxt "KTar|"
 msgid "Application limitation: Can not add file larger than %1 bytes"
 msgstr ""
-"Programmas ierobežojums: nevar pievienot datnes, kuru izmērs pārsniedz %1 "
+"Lietotnes ierobežojums: nevar pievienot datnes, kuru izmērs pārsniedz %1 "
 "baitus"
 
 #: ktar.cpp:884
@@ -350,7 +351,7 @@ msgstr "Neizdevās rakstīt galveni: %1"
 #: ktar.cpp:906 ktar.cpp:975
 msgctxt "KTar|"
 msgid "Application error: attempted to write into non-writable TAR file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā TAR datnē"
+msgstr "Lietotnes kļūda: mēģinājums rakstīt nerakstāmā TAR datnē"
 
 #: kzip.cpp:698 kzip.cpp:723
 #, qt-format
@@ -497,13 +498,12 @@ msgstr "Neizdevās ierakstīt centrālās direktorijas ierakstu: %1"
 #: kzip.cpp:1484
 msgctxt "KZip|"
 msgid "Application error: ZIP file must be open before being written into"
-msgstr ""
-"Programmas kļūda: ZIP datnei ir jābūt atvērtai, lai tajā varētu rakstīt"
+msgstr "Lietotnes kļūda: ZIP datnei ir jābūt atvērtai, lai tajā varētu rakstīt"
 
 #: kzip.cpp:1490
 msgctxt "KZip|"
 msgid "Application error: attempted to write into non-writable ZIP file"
-msgstr "Programmas kļūda: mēģinājums rakstīt nerakstāmā ZIP datnē"
+msgstr "Lietotnes kļūda: mēģinājums rakstīt nerakstāmā ZIP datnē"
 
 #: kzip.cpp:1496
 msgctxt "KZip|"
