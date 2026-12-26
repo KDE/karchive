@@ -7,7 +7,7 @@
 #ifndef KTAR_H
 #define KTAR_H
 
-#include <karchive.h>
+#include "karchive.h"
 
 /*!
  * \class KTar

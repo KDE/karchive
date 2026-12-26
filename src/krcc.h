@@ -6,7 +6,7 @@
 #ifndef KRCC_H
 #define KRCC_H
 
-#include <karchive.h>
+#include "karchive.h"
 
 /*!
  * \class KRcc

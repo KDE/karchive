@@ -6,7 +6,7 @@
 #ifndef KZIP_H
 #define KZIP_H
 
-#include <karchive.h>
+#include "karchive.h"
 
 #include "kzipfileentry.h" // for source compat
 

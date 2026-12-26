@@ -19,10 +19,10 @@
 #include <qplatformdefs.h>
 
 #include "kcompressiondevice.h"
+#include "kfilterbase.h"
+#include "kgzipfilter.h"
 #include "klimitediodevice_p.h"
-#include <kfilterbase.h>
-#include <kgzipfilter.h>
-#include <kxzfilter.h>
+#include "kxzfilter.h"
 
 #include "zlib.h"
 #include <ctime> // time()

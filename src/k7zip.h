@@ -6,7 +6,7 @@
 #ifndef K7ZIP_H
 #define K7ZIP_H
 
-#include <karchive.h>
+#include "karchive.h"
 
 /*!
  * \class K7Zip
