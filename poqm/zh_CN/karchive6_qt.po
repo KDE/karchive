@@ -48,7 +48,7 @@ msgstr "下一个文件头大小小于 0"
 #: k7zip.cpp:2741
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "下一个文件头超出了文件末尾"
 
 #: k7zip.cpp:2752
 #, qt-format
