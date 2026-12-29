@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 05:08-0300\n"
+"PO-Revision-Date: 2026-12-28 09:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -98,13 +98,12 @@ msgstr ""
 "O arquivo tem %1 arquivos, o que é mais do que a quantidade suportada (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
 msgstr ""
-"O arquivo tem %1 arquivos, o que é mais do que a quantidade suportada (%2)"
+"O arquivo contém %1 arquivos, o que é mais do que o seu cabeçalho consegue "
+"comportar (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"

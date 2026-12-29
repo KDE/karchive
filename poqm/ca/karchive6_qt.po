@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: karchive\n"
-"PO-Revision-Date: 2026-12-25 10:52+0100\n"
+"PO-Revision-Date: 2026-12-28 09:14+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -103,12 +103,11 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "L'arxiu té %1 fitxers, que és més que la quantitat permesa (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "L'arxiu té %1 fitxers, que és més que la quantitat permesa (%2)"
+msgstr ""
+"L'arxiu té %1 fitxers, que és més que la seva capçalera pot controlar (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"

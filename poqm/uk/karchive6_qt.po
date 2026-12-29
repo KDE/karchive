@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 13:54+0200\n"
+"PO-Revision-Date: 2026-12-28 07:54+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -100,13 +100,12 @@ msgstr ""
 "В архіві %1 файлів, що перевищує максимальну підтримувану кількість (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
 msgstr ""
-"В архіві %1 файлів, що перевищує максимальну підтримувану кількість (%2)"
+"В архіві %1 файлів, що перевищує максимальну підтримувану кількість архівів "
+"для заголовка (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"
