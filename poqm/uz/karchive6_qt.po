@@ -101,12 +101,12 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Arxivda %1 ta fayl bor, bu qöllab-quvvatlanadigan miqdordan (%2) köp"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "Arxivda %1 ta fayl bor, bu qöllab-quvvatlanadigan miqdordan (%2) köp"
+msgstr ""
+"Arxivda %1 ta fayl bor, bu uning sarlavhasi siğdira oladigan miqdordan (%2) "
+"köp"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"

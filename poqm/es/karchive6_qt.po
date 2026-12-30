@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: karchive6_qt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-02-28 00:41+0000\n"
-"PO-Revision-Date: 2026-12-25 22:19+0100\n"
+"PO-Revision-Date: 2026-12-28 16:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -105,13 +105,12 @@ msgstr ""
 "El archivador tiene %1 archivos, que son más de la cantidad permitida (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
 msgstr ""
-"El archivador tiene %1 archivos, que son más de la cantidad permitida (%2)"
+"El archivador tiene %1 archivos, que son más de los que puede contener su "
+"cabecera (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"

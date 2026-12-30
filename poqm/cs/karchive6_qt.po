@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 19:46+0100\n"
+"PO-Revision-Date: 2026-12-28 10:34+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -98,12 +98,11 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Archiv obsahuje %1 souborů, což je více než povolený počet (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "Archiv obsahuje %1 souborů, což je více než povolený počet (%2)"
+msgstr ""
+"Archiv obsahuje %1 souborů, což je více, než kolik pojme jeho hlavička (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"
