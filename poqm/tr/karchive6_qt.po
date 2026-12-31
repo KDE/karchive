@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-29 15:01+0300\n"
+"PO-Revision-Date: 2026-12-30 15:37+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -274,7 +274,7 @@ msgstr "Desteklenmeyen kip %1"
 #, qt-format
 msgctxt "KRcc|"
 msgid "Failed to register resource %1 under prefix %2"
-msgstr "%1 özkaynağı, %2 öneki altında kaydedilemedi"
+msgstr "%1 özkaynağı, %2 ön eki altında kaydedilemedi"
 
 #: ktar.cpp:354
 #, qt-format

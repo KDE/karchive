@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-07 22:31+0200\n"
+"PO-Revision-Date: 2026-12-30 18:56+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #: k7zip.cpp:2729
@@ -21,7 +21,7 @@ msgstr "Не може да се получи основно устройство
 #: k7zip.cpp:2737
 msgctxt "K7Zip|"
 msgid "Read header failed"
-msgstr "Неуспешно четене на заглавието"
+msgstr "Неуспешно четене на хедър"
 
 #: k7zip.cpp:2743
 msgctxt "K7Zip|"
@@ -36,35 +36,35 @@ msgstr "Лош CRC"
 #: k7zip.cpp:2775
 msgctxt "K7Zip|"
 msgid "Next header size is too big"
-msgstr "Размерът на следващото заглавие е твърде голям"
+msgstr "Размерът на следващия хедър е твърде голям"
 
 #: k7zip.cpp:2780
 msgctxt "K7Zip|"
 msgid "Next header size is less than zero"
-msgstr "Размерът на следващото заглавие е по-малък от нула"
+msgstr "Размерът на следващия хедър е по-малък от нула"
 
 #: k7zip.cpp:2788
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "Следващият хедър излиза извън края на файла"
 
 #: k7zip.cpp:2799
 #, qt-format
 msgctxt "K7Zip|"
 msgid "Failed read next header size; should read %1, read %2"
 msgstr ""
-"Неуспешно прочитане на следващия размер на заглавието; трябва да се прочете "
-"%1, прочетете %2"
+"Неуспешно прочитане на размера на следващия хедър; трябва да се прочете %1, "
+"прочетено е %2"
 
 #: k7zip.cpp:2812
 msgctxt "K7Zip|"
 msgid "Bad next header CRC"
-msgstr "Лош CRC на следващо заглавие"
+msgstr "Лош CRC на следващ хедър"
 
 #: k7zip.cpp:2820
 msgctxt "K7Zip|"
 msgid "Error in header"
-msgstr "Грешка в заглавието"
+msgstr "Грешка в хедъра"
 
 #: k7zip.cpp:2838 k7zip.cpp:2871
 msgctxt "K7Zip|"
@@ -74,7 +74,7 @@ msgstr "Необходима е парола за този архив"
 #: k7zip.cpp:2844
 msgctxt "K7Zip|"
 msgid "Wrong header type"
-msgstr "Грешен тип на заглавието"
+msgstr "Грешен тип на хедъра"
 
 #: k7zip.cpp:2854 k7zip.cpp:2860
 msgctxt "K7Zip|"
@@ -89,7 +89,7 @@ msgstr "Грешка при четене на информация за осно
 #: k7zip.cpp:2889
 msgctxt "K7Zip|"
 msgid "Error while reading header"
-msgstr "Грешка при четене на заглавието"
+msgstr "Грешка при четене на хедъра"
 
 #: k7zip.cpp:2897 k7zip.cpp:2905
 #, qt-format
@@ -98,12 +98,12 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Архивът съдържа %1 файла, което е повече от поддържания брой (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "Архивът съдържа %1 файла, което е повече от поддържания брой (%2)"
+msgstr ""
+"Архивът съдържа %1 файла, което е повече от броят, който може да съдържа "
+"хедърът (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"
@@ -141,7 +141,7 @@ msgstr "Грешка при запис"
 #: k7zip.cpp:3322
 msgctxt "K7Zip|"
 msgid "Failed while encoding header"
-msgstr "Неуспешно кодиране на заглавието"
+msgstr "Неуспешно кодиране на хедъра"
 
 #: k7zip.cpp:3366
 msgctxt "K7Zip|"
@@ -307,7 +307,7 @@ msgstr "Не може да се получи основното устройст
 #: ktar.cpp:415
 msgctxt "KTar|"
 msgid "Could not read tar header"
-msgstr "Не можа да прочете заглавието на tar"
+msgstr "Не можа да прочете хедъра на tar"
 
 #: ktar.cpp:601 ktar.cpp:616
 #, qt-format
@@ -356,7 +356,7 @@ msgstr ""
 #, qt-format
 msgctxt "KTar|"
 msgid "Failed to write header: %1"
-msgstr "Не успя да запише заглавието: %1"
+msgstr "Не успя да запише хедъра: %1"
 
 #: ktar.cpp:906 ktar.cpp:975
 msgctxt "KTar|"
@@ -387,7 +387,7 @@ msgstr "Невалиден ZIP файл. Broken ExtraField."
 #: kzip.cpp:793 kzip.cpp:816
 msgctxt "KZip|"
 msgid "Could not seek to next header token"
-msgstr "Не може да се търси следващ токен на заглавието"
+msgstr "Не може да се търси следващ токен на хедъра"
 
 #: kzip.cpp:808
 msgctxt "KZip|"
@@ -433,7 +433,7 @@ msgctxt "KZip|"
 msgid ""
 "Invalid ZIP file, inconsistent Local Header Offset in Central Directory at %1"
 msgstr ""
-"Невалиден ZIP файл, непоследователно локално отместване на заглавката в "
+"Невалиден ZIP файл, непоследователно локално отместване на хедъра в "
 "централната директория на %1"
 
 #: kzip.cpp:987
@@ -455,7 +455,7 @@ msgstr "Не може да се търси следващ запис"
 #: kzip.cpp:1074
 msgctxt "KZip|"
 msgid "Not a ZIP file, no Local File Header found."
-msgstr "Не е ZIP файл, не е намерена заглавка на локален файл."
+msgstr "Не е ZIP файл, не е намерен хедър на локален файл."
 
 #: kzip.cpp:1078
 #, qt-format
@@ -467,13 +467,13 @@ msgstr "Невалиден ZIP файл. Неразпознат хедър пр�
 #, qt-format
 msgctxt "KZip|"
 msgid "Could not seek to next file header: %1"
-msgstr "Не може да се търси заглавието на следващия файл: %1"
+msgstr "Не може да се търси хедъра на следващия файл: %1"
 
 #: kzip.cpp:1132 kzip.cpp:1142 kzip.cpp:1324
 #, qt-format
 msgctxt "KZip|"
 msgid "Could not write file header: %1"
-msgstr "Не можа да запише заглавието на файла: %1"
+msgstr "Не можа да запише хедъра на файла: %1"
 
 #: kzip.cpp:1154
 #, qt-format
