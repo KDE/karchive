@@ -3,9 +3,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-03 20:20+0200\n"
+"PO-Revision-Date: 2026-12-31 08:51+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: k7zip.cpp:2729
 msgctxt "K7Zip|"
@@ -48,7 +48,7 @@ msgstr "גודל הכותרת הבאה קטן מאפס"
 #: k7zip.cpp:2788
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "הכותרת הבאה חורגת מעבר לסוף הקובץ"
 
 #: k7zip.cpp:2799
 #, qt-format
@@ -98,12 +98,10 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "בארכיון יש %1 קבצים שזה יותר מהכמות הנתמכת (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "בארכיון יש %1 קבצים שזה יותר מהכמות הנתמכת (%2)"
+msgstr "בארכיון יש %1 קבצים שזה יותר ממה שכותרת יכולה להחזיק (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"

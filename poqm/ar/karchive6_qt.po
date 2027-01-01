@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-05 08:51+0400\n"
+"PO-Revision-Date: 2026-12-31 08:39+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -47,7 +47,7 @@ msgstr "حجم العنوان التالي أقل من الصفر"
 #: k7zip.cpp:2788
 msgctxt "K7Zip|"
 msgid "Next header goes past the end of the file"
-msgstr ""
+msgstr "العنوان التالي يتجاوز نهاية الملف"
 
 #: k7zip.cpp:2799
 #, qt-format
@@ -97,12 +97,11 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "يحتوي الأرشيف على %1 ملفًا، وهو عدد أكبر من العدد المسموح به (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "يحتوي الأرشيف على %1 ملفًا، وهو عدد أكبر من العدد المسموح به (%2)"
+msgstr ""
+"يحتوي الأرشيف على %1 ملفًا، وهو عدد أكبر مما يمكن أن يستوعبه العنوان (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"
