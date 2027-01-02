@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-25 07:48+0200\n"
+"PO-Revision-Date: 2026-12-28 07:53+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -100,12 +100,11 @@ msgid "Archive has %1 files which is more than the supported amount (%2)"
 msgstr "Архив содержит %1 файлов, что превышает поддерживаемый предел (%2)"
 
 #: k7zip.cpp:2912
-#, fuzzy, qt-format
-#| msgctxt "K7Zip|"
-#| msgid "Archive has %1 files which is more than the supported amount (%2)"
+#, qt-format
 msgctxt "K7Zip|"
 msgid "Archive has %1 files which is more than its header can hold (%2)"
-msgstr "Архив содержит %1 файлов, что превышает поддерживаемый предел (%2)"
+msgstr ""
+"Количество файлов в архиве (%1) больше, чем допускает его заголовок (%2)"
 
 #: k7zip.cpp:2971
 msgctxt "K7Zip|"
